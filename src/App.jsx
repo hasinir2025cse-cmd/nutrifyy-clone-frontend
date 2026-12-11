@@ -6,7 +6,7 @@ import axios from 'axios';
 import { Foods, MyTrack, AddDish, Users } from './Pages';
 import './App.css';
 
-const API = "https://nutrify-clone-backendabout:sanitized";
+const API = "https://nutrify-clone-backend.onrender.com/api";
 
 function Header() {
   const navigate = useNavigate();
