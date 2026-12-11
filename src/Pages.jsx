@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
-const API = "https://onrender.com";
+const API = "https://nutrify-clone-backendabout:sanitized";
 
 function Foods() {
   const [foods, setFoods] = useState([]);
