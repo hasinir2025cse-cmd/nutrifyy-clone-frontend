@@ -1,0 +1,8 @@
+.testimonial-card { display:flex; flex-direction:column; min-height:225px; padding:24px; border:1px solid #e8e5f2; border-radius:18px; background:linear-gradient(145deg,#fff,#faf9ff); box-shadow:0 12px 30px #2420440a; }
+.testimonial-stars { color:#e6a735; letter-spacing:3px; }
+.testimonial-quote { flex:1; color:#55536b; font-size:15px; line-height:1.7; }
+.testimonial-person { display:flex; align-items:center; gap:12px; }
+.testimonial-avatar { display:grid; width:42px; height:42px; place-items:center; border-radius:50%; background:#eeeaff; color:#7054dc; font-weight:800; }
+.testimonial-person strong,.testimonial-person small { display:block; }
+.testimonial-person strong { color:#29283d; font-size:14px; }
+.testimonial-person small { margin-top:3px; color:#89869a; font-size:12px; }

@@ -1,0 +1,6 @@
+.drift-wall { position:absolute; inset:0; overflow:hidden; pointer-events:none; opacity:.35; }
+.drift-wall span { position:absolute; width:34vw; height:34vw; min-width:220px; min-height:220px; border:1px solid #c7baff55; border-radius:44%; filter:blur(1px); animation:drift 22s ease-in-out infinite alternate; }
+.drift-wall span:nth-child(1) { left:-8%; top:10%; }
+.drift-wall span:nth-child(2) { right:-8%; top:28%; animation-delay:-7s; transform:rotate(45deg); }
+.drift-wall span:nth-child(3) { left:35%; bottom:-28%; animation-delay:-13s; }
+@keyframes drift { from { transform:translate3d(-15px,10px,0) rotate(0deg); } to { transform:translate3d(35px,-25px,0) rotate(25deg); } }

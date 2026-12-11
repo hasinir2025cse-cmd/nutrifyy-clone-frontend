@@ -1,0 +1,11 @@
+.grid-motion { width:min(1200px,100%); height:680px; margin:24px auto 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:14px; overflow:hidden; mask-image:linear-gradient(transparent,#000 8%,#000 92%,transparent); }
+.grid-motion-column { display:flex; flex-direction:column; gap:14px; animation:grid-motion-up 28s linear infinite; }
+.grid-motion-column:nth-child(even) { animation-name:grid-motion-down; }
+.grid-motion-column:hover { animation-play-state:paused; }
+.grid-motion-tile { position:relative; flex:0 0 190px; overflow:hidden; border-radius:14px; background:#e9e8f0; }
+.grid-motion-tile img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s; }
+.grid-motion-tile:hover img { transform:scale(1.07); }
+.grid-motion-tile span { position:absolute; left:0; right:0; bottom:0; padding:25px 10px 10px; color:white; text-align:left; font-size:11px; background:linear-gradient(transparent,#000b); }
+@keyframes grid-motion-up { to { transform:translateY(-50%); } }
+@keyframes grid-motion-down { from { transform:translateY(-50%); } to { transform:translateY(0); } }
+@media(max-width:700px) { .grid-motion { grid-template-columns:repeat(2,minmax(0,1fr)); height:600px; } .grid-motion-column:nth-child(n+3) { display:none; } }

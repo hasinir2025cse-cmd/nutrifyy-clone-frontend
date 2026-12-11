@@ -1,0 +1,9 @@
+.holo-card { position:relative; isolation:isolate; overflow:hidden; min-height:300px; padding:25px 17px; color:#fff; border:1px solid #a99cff66; border-radius:18px; background:linear-gradient(145deg,#17172e,#34306b 58%,#19182d); box-shadow:0 12px 28px #27204b20; transition:transform .25s,box-shadow .25s; }
+.holo-card:hover { transform:translateY(-6px) rotateX(2deg); box-shadow:0 20px 38px #4c3aa344; }
+.holo-card-shine { position:absolute; inset:-60%; z-index:-1; opacity:.25; background:linear-gradient(115deg,transparent 42%,#fff 49%,#a8ffff 52%,transparent 60%); transform:translateX(-55%) rotate(15deg); transition:transform .7s; }
+.holo-card:hover .holo-card-shine { transform:translateX(55%) rotate(15deg); }
+.holo-card-avatar { width:104px; height:104px; border:3px solid #d6caff; border-radius:50%; object-fit:cover; background:white; }
+.holo-card h2 { margin:14px 0 4px; font-size:19px; }
+.holo-card-role { margin:0 0 15px; color:#c9c0ff; font-size:13px; }
+.holo-card-info { border-top:1px solid #ffffff30; padding-top:9px; color:#e5e2f7; font-size:12px; overflow-wrap:anywhere; }
+.holo-card-info p { margin:7px 0; }

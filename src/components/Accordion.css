@@ -1,0 +1,6 @@
+.accordion { display:grid; gap:12px; max-width:850px; margin:0 auto; }
+.accordion-item { overflow:hidden; border:1px solid #e8e5f2; border-radius:14px; background:#fff; }
+.accordion-question { width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 20px; border:0; background:transparent; color:#29283d; text-align:left; font:inherit; font-weight:700; cursor:pointer; }
+.accordion-symbol { color:#7555df; font-size:24px; }
+.accordion-answer { margin:0; padding:0 20px 18px; color:#77758b; line-height:1.65; }
+.accordion-item.is-open { border-color:#cfc5ff; box-shadow:0 8px 24px #7555df12; }

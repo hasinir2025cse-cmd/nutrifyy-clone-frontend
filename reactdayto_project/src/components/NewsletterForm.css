@@ -1,0 +1,8 @@
+.newsletter-form { max-width:850px; margin:0 auto; padding:26px; border-radius:18px; background:#211d3c; color:#fff; text-align:left; }
+.newsletter-form h3 { margin:0 0 7px; font-size:22px; }
+.newsletter-form p { margin:0 0 18px; color:#d2cdec; font-size:14px; }
+.newsletter-controls { display:flex; gap:10px; }
+.newsletter-controls input { flex:1; min-width:0; padding:13px 14px; border:1px solid #ffffff38; border-radius:9px; outline:none; background:#fff; color:#29283d; font:inherit; }
+.newsletter-controls button { padding:13px 19px; border:0; border-radius:9px; background:#a998ff; color:#211d3c; font-weight:800; cursor:pointer; }
+.newsletter-form .newsletter-success { margin:12px 0 0; color:#bdf3d1; }
+@media(max-width:560px) { .newsletter-controls { flex-direction:column; } }
