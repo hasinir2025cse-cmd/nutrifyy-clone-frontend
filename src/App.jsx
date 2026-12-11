@@ -6,7 +6,7 @@ import axios from 'axios';
 import { Foods, MyTrack, AddDish, Users } from './Pages';
 import './App.css';
 
-const API = "http://localhost:4000/api";
+const API = "https://onrender.com";
 
 function Header() {
   const navigate = useNavigate();

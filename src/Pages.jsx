@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 
-const API = "http://localhost:4000/api";
+const API = "https://onrender.com";
 
 function Foods() {
   const [foods, setFoods] = useState([]);
